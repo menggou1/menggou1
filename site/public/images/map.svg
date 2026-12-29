@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 164">
+  <defs>
+    <pattern id="paper" width="15" height="15" patternUnits="userSpaceOnUse">
+      <circle cx="7" cy="7" r=".85" fill="#615577" opacity=".18"/>
+    </pattern>
+    <path id="spark" d="M0-10Q1 0 8 0Q1 1 0 10Q-1 1-8 0Q-1-1 0-10" fill="#9c87c6"/>
+  </defs>
+  <path fill="#efebf7" d="M0 0h400v164H0z"/>
+  <path fill="url(#paper)" d="M0 0h400v164H0z"/>
+  <ellipse cx="201" cy="137" rx="93" ry="6" fill="#615577" opacity=".09"/>
+  <use href="#spark" x="88" y="96"/><use href="#spark" x="310" y="62"/>
+  <g fill="none" stroke="#615577" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+  <path d="M185 82h-18q-11 0-11-11V51q0-9-10-9h-21m55 40h-13q-11 0-11 11v20q0 9-10 9h-21M215 82h18q11 0 11-11V51q0-9 10-9h18m-52 40h13q11 0 11 11v20q0 9 10 9h18M228 82h47M126 82h46" stroke-width="2.5"/>
+  <rect x="165" y="58" width="70" height="54" rx="13" fill="#9c87c6"/>
+  <rect x="165" y="54" width="70" height="54" rx="13" fill="#cdbdea"/>
+  <path fill="#fffaff" d="M198 91v-4c0-4-9-6-9-15a11 11 0 1 1 22 0c0 9-9 11-9 15v4Z" transform="translate(0 3)"/>
+  <path d="M195 91h10m-8 5h6m-8-20 5 5 5-5m-5 5v8"/>
+  <g fill="#fffaff">
+    <rect x="96" y="31" width="45" height="22" rx="9"/>
+    <rect x="101" y="111" width="40" height="22" rx="9" fill="#d9caef"/>
+    <rect x="262" y="31" width="40" height="22" rx="9" fill="#d9caef"/>
+    <rect x="260" y="111" width="45" height="22" rx="9"/>
+    <circle cx="126" cy="82" r="9"/><circle cx="275" cy="82" r="9"/>
+  </g>
+  <path d="M108 42h21m144 80h19" stroke="#a897c9" stroke-width="3"/>
+  </g>
+</svg>

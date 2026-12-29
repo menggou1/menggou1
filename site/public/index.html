@@ -1,0 +1,107 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Lexible 的个人主页。记录课余编程和日常使用的小工具，包括 FocusTodo-Local、Xmind Web Viewer 和宿舍电量查询。">
+  <title>Lexible · 个人主页</title>
+  <link rel="icon" href="images/mark.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="style.css">
+  <script src="main.js" defer></script>
+</head>
+<body id="home">
+  <svg aria-hidden="true" width="0" height="0" class="symbols" xmlns="http://www.w3.org/2000/svg">
+    <symbol id="arrow" viewBox="0 0 24 24"><path d="M5 19 19 5M6 5h13v13"/></symbol>
+    <symbol id="down" viewBox="0 0 24 24"><path d="M12 3v17m-7-7 7 7 7-7"/></symbol>
+    <symbol id="moon" viewBox="0 0 24 24"><path d="M21 13A9.2 9.2 0 0 1 11 3a9.1 9.1 0 1 0 10 10Z"/></symbol>
+    <symbol id="sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M2 12h2m16 0h2M5 5l1.4 1.4m11.2 11.2L19 19M5 19l1.4-1.4M17.6 6.4 19 5"/></symbol>
+    <symbol id="github" viewBox="0 0 24 24">
+      <path fill="currentColor" stroke="none" d="M12 .5a11.8 11.8 0 0 0-3.73 23c.59.11.8-.25.8-.57v-2.2c-3.28.72-3.97-1.39-3.97-1.39-.54-1.36-1.31-1.72-1.31-1.72-1.08-.74.08-.72.08-.72 1.18.09 1.8 1.22 1.8 1.22 1.06 1.8 2.77 1.28 3.45.98.11-.76.42-1.28.75-1.57-2.62-.3-5.38-1.31-5.38-5.83 0-1.29.46-2.34 1.22-3.17-.12-.3-.53-1.5.12-3.13 0 0 .99-.32 3.25 1.21a11 11 0 0 1 5.92 0c2.26-1.53 3.25-1.21 3.25-1.21.65 1.63.24 2.83.12 3.13a4.55 4.55 0 0 1 1.22 3.17c0 4.53-2.76 5.53-5.4 5.82.43.37.81 1.09.81 2.2v3.21c0 .32.21.69.81.57A11.8 11.8 0 0 0 12 .5Z"/>
+    </symbol>
+  </svg>
+
+  <header class="wrap">
+    <a class="brand" href="#home"><img src="images/mark.svg" width="35" height="35" alt="">Lexible</a>
+    <nav aria-label="站内导航">
+      <a href="#home" aria-current="location">首页</a>
+      <a href="#projects">项目</a>
+      <a href="#tools">工具</a>
+      <a href="#about">关于</a>
+    </nav>
+    <div class="actions">
+      <a href="https://github.com/menggou1" aria-label="Lexible 的 GitHub 主页"><svg class="icon"><use href="#github"/></svg>GitHub <svg class="icon small"><use href="#arrow"/></svg></a>
+      <button id="theme" aria-label="深色模式" aria-pressed="false" hidden>
+        <svg class="icon"><use href="#moon"/></svg>
+      </button>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <section class="hero" aria-labelledby="hello">
+      <div class="intro">
+        <span class="eyebrow" lang="en">Personal dev space</span>
+        <h1 id="hello" lang="en">Hello, I’m <span>Lexible.</span></h1>
+        <p>食品科学与工程专业本科生，课余自学编程。<br>从一个具体问题开始，做一个真正用得上的工具。</p>
+        <a class="cta" href="#projects">浏览项目 <svg class="icon"><use href="#down"/></svg></a>
+      </div>
+    </section>
+
+    <section id="projects">
+      <div class="heading">
+        <h2>精选项目 <span lang="en">Selected projects</span></h2>
+        <a href="https://github.com/menggou1?tab=repositories">全部仓库 <svg class="icon small"><use href="#arrow"/></svg></a>
+      </div>
+      <div class="grid">
+        <article>
+          <img src="images/focus.svg" alt="" width="400" height="164">
+          <div class="copy">
+            <h3><a href="https://github.com/menggou1/FocusTodo-Local">FocusTodo-Local <svg class="icon"><use href="#arrow"/></svg></a></h3>
+            <p>把任务清单、专注计时和日程放在一起。数据留在本机，支持备份和恢复。</p>
+            <ul><li>React</li><li>TypeScript</li><li>Vite</li></ul>
+          </div>
+        </article>
+        <article>
+          <img src="images/map.svg" alt="" width="400" height="164">
+          <div class="copy">
+            <h3><a href="https://github.com/menggou1/xmind-web-viewer">Xmind Web Viewer <svg class="icon"><use href="#arrow"/></svg></a></h3>
+            <p>在浏览器里阅读思维导图，搜索全文、折叠分支，或分享指向某个节点的链接。</p>
+            <ul><li>React Flow</li><li>TypeScript</li><li>Web Worker</li></ul>
+          </div>
+        </article>
+        <article>
+          <img src="images/power.svg" alt="" width="400" height="164">
+          <div class="copy">
+            <h3><a href="https://github.com/menggou1/check-electricity-public">Electricity Monitor <svg class="icon"><use href="#arrow"/></svg></a></h3>
+            <p>每天记录河南科技大学宿舍的剩余电量，统计一段时间内的净耗电量并绘图。</p>
+            <ul><li>Python</li><li>Playwright</li><li>Pandas</li></ul>
+          </div>
+        </article>
+      </div>
+      <p class="credit">FocusTodo-Local 基于 Lâm Ngọc Khương 的 FocusTodo 7.1.1 维护与重构。
+        <a href="https://menggou1.github.io/FocusTodo-Local/">在线体验</a> · <a href="https://github.com/menggou1/FocusTodo-Local/releases">发行版本</a>
+      </p>
+    </section>
+
+    <div class="notes">
+      <section id="tools">
+        <h2>常用工具 <span lang="en">Toolkit</span></h2>
+        <dl>
+          <dt>网页开发</dt><dd>HTML、CSS、JavaScript、TypeScript、React、Vite</dd>
+          <dt>日常自动化</dt><dd>Python、Playwright、PowerShell</dd>
+          <dt>版本与构建</dt><dd>Git、GitHub Actions</dd>
+        </dl>
+      </section>
+      <section id="about">
+        <h2>关于我 <span lang="en">About</span></h2>
+        <p>我是 Lexible。平时喜欢折腾软件，也喜欢整理学习笔记。很多小工具都是从自己反复遇到的问题开始，边用边改。</p>
+        <p>写代码时会用 AI 辅助，自己梳理需求、读代码、测试改动。有什么建议，欢迎在对应项目的 Issues 里聊聊。</p>
+      </section>
+    </div>
+  </main>
+
+  <footer class="wrap">
+    <a href="https://github.com/menggou1"><svg class="icon"><use href="#github"/></svg>menggou1</a>
+    <a href="#home">回到顶部 <svg class="icon small"><use href="#down"/></svg></a>
+  </footer>
+</body>
+</html>
