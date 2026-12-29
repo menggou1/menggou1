@@ -1,36 +1,36 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1000" height="320" viewBox="0 0 1000 320" role="img" aria-labelledby="title desc">
   <title id="title">Lexible — personal development space</title>
-  <desc id="desc">Hello, I'm Lexible. Curiosity-driven. Building useful things. Food Science, Programming, Everyday Tools.</desc>
+  <desc id="desc">Hello, I'm Lexible. Curiosity-driven. Building useful things. Programming, Automation, Everyday Tools.</desc>
   <defs>
     <clipPath id="frame"><rect width="1000" height="320" rx="16"/></clipPath>
   </defs>
   <g clip-path="url(#frame)">
-    <rect width="1000" height="320" fill="#EAF0F7"/>
-    <rect width="600" height="320" fill="#17243B"/>
-    <path d="M600 0V320" stroke="#6688B7" stroke-width="2"/>
+    <rect width="1000" height="320" fill="#F8EDF3"/>
+    <rect width="600" height="320" fill="#332831"/>
+    <path d="M600 0V320" stroke="#C781A5" stroke-width="2"/>
     <g font-family="Arial, Helvetica, sans-serif">
-      <rect x="44" y="39" width="7" height="7" rx="2" fill="#B4A0D7"/>
-      <text x="64" y="47" fill="#6688B7" font-size="13" letter-spacing="2.4">LEXIBLE / PERSONAL DEV SPACE</text>
-      <text x="42" y="128" fill="#EAF0F7" font-size="49" font-weight="700" letter-spacing="-1.5">Hello, I'm Lexible.</text>
-      <text x="44" y="174" fill="#EAF0F7" font-size="21">Curiosity-driven.</text>
-      <text x="44" y="206" fill="#EAF0F7" font-size="21">Building useful things.</text>
-      <path d="M44 244H548" stroke="#6688B7" stroke-opacity=".45"/>
-      <text x="44" y="278" fill="#6688B7" font-size="13" letter-spacing="1.5">SMALL IDEAS. PRACTICAL TOOLS.</text>
-      <text x="640" y="47" fill="#6688B7" font-size="12" letter-spacing="2">AT THE INTERSECTION OF</text>
-      <g fill="#17243B" font-size="23" font-weight="700">
-        <text x="673" y="112">Food Science</text>
-        <text x="673" y="173">Programming</text>
+      <rect x="44" y="39" width="7" height="7" rx="2" fill="#A69AB5"/>
+      <text x="64" y="47" fill="#E2AFC8" font-size="13" letter-spacing="2.4">LEXIBLE / PERSONAL DEV SPACE</text>
+      <text x="42" y="128" fill="#F8EDF3" font-size="49" font-weight="700" letter-spacing="-1.5">Hello, I'm Lexible.</text>
+      <text x="44" y="174" fill="#F8EDF3" font-size="21">Curiosity-driven.</text>
+      <text x="44" y="206" fill="#F8EDF3" font-size="21">Building useful things.</text>
+      <path d="M44 244H548" stroke="#C781A5" stroke-opacity=".45"/>
+      <text x="44" y="278" fill="#E2AFC8" font-size="13" letter-spacing="1.5">SMALL IDEAS. PRACTICAL TOOLS.</text>
+      <text x="640" y="47" fill="#885271" font-size="12" letter-spacing="2">CURRENT INTERESTS</text>
+      <g fill="#332831" font-size="23" font-weight="700">
+        <text x="673" y="112">Programming</text>
+        <text x="673" y="173">Automation</text>
         <text x="673" y="234">Everyday Tools</text>
       </g>
-      <g fill="#6688B7" font-size="12" font-family="Consolas, monospace">
+      <g fill="#885271" font-size="12" font-family="Consolas, monospace">
         <text x="639" y="109">01</text>
         <text x="639" y="170">02</text>
         <text x="639" y="231">03</text>
       </g>
-      <path d="M643 120V151M643 181V212" stroke="#6688B7" stroke-opacity=".5"/>
-      <path d="M640 258H956" stroke="#6688B7" stroke-opacity=".35"/>
-      <circle cx="646" cy="281" r="4" fill="#B4A0D7"/>
-      <text x="661" y="285" fill="#6688B7" font-size="12" letter-spacing="1">LEARN / BUILD / REFINE</text>
+      <path d="M643 120V151M643 181V212" stroke="#C781A5" stroke-opacity=".5"/>
+      <path d="M640 258H956" stroke="#C781A5" stroke-opacity=".35"/>
+      <circle cx="646" cy="281" r="4" fill="#A69AB5"/>
+      <text x="661" y="285" fill="#885271" font-size="12" letter-spacing="1">LEARN / BUILD / REFINE</text>
     </g>
   </g>
 </svg>
